@@ -9,7 +9,7 @@ public class HaloJava {
     	switch (bilangan)
     	{
     	case 1:
-    		System.out.println("Berikut adalah bilangan fibonacci 1-20");
+    		System.out.println("Berikut adalah bilangan fibonacci 1-10");
     		BilFibonacci baru = new BilFibonacci();
     		baru.fibonacci();
     		break;
@@ -31,4 +31,5 @@ public class HaloJava {
 /**
 ini adalah komentar
 tapi multiline
+
 */
